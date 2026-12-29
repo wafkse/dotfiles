@@ -25,6 +25,8 @@ declare -a PATH_LIST=( "$HOME/util" "$HOME/.local/bin" )
 
 [ -d "$HOME/.lmstudio/bin" ] && PATH_LIST+=( "$HOME/.lmstudio/bin" )
 
+[ -d "$HOME/.radicle/bin" ] && PATH_LIST+=( "$HOME/.radicle/bin" )
+
 # NOTE: Add android-specific tooling to $PATH if their respective directories exist.
 ANDROID_SDK="${ENVIRONMENT_TABLE[ANDROID_HOME]}"
 

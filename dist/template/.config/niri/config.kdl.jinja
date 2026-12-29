@@ -24,8 +24,6 @@
     {% endif -%}
 {%- endmacro %}
 
-
-
 {% macro EmitMatcher(DirectiveName, MatchTree) -%}
     {%- if MatchTree is mapping -%}
 {{ DirectiveName }}{{ InlineMatchCondition(MatchObject=MatchTree) }}
